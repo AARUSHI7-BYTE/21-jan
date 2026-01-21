@@ -1,0 +1,24 @@
+{
+  "name": "21-jan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AARUSHI7-BYTE/21-jan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AARUSHI7-BYTE/21-jan/issues"
+  },
+  "homepage": "https://github.com/AARUSHI7-BYTE/21-jan#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
